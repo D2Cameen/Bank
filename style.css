@@ -1,0 +1,54 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f6fb;
+  margin: 0;
+  padding: 20px 0 60px 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/*  Hero */
+.hero {
+  background: white;
+  padding: 26px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.hero h1 { margin: 0 0 6px 0; }
+.hero p { margin: 0; color: #666; }
+
+/* Panels layout */
+.panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/*  Panel style */
+.panel {
+  background: white;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+}
+
+.panel-inner {
+  margin-top: 10px;
+}
+
+.form-control { border-radius: 6px; }
+
+/*  Buttons full width spacing inside panel actions */
+.actions { margin-top: 10px; display:flex; justify-content:center; }
+.actions .btn { width: 100%; }
+
+/*  Balance display */
+.balance { margin-top: 14px; font-weight: 600; color: #333; }
+.balance strong { background: #1e90ff; color: white; padding: 4px 8px; border-radius: 6px; }
